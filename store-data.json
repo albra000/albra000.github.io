@@ -1,0 +1,35 @@
+{
+  "app": "wadalkhalifa",
+  "version": 1,
+  "updatedAt": "2026-12-14T12:58:39.522Z",
+  "catalog": {
+    "overrides": {},
+    "products": []
+  },
+  "payments": [
+    {
+      "id": "pay-bank",
+      "name": "تحويل بنكي",
+      "note": "حوّل المبلغ إلى حساب المتجر ثم أرسل صورة الإيصال. (تجريبي — لا يوجد دفع حقيقي)",
+      "enabled": true
+    },
+    {
+      "id": "pay-wallet",
+      "name": "محفظة إلكترونية",
+      "note": "جوالي / كاش / STC Pay — أرسل رقم العملية بعد التحويل. (تجريبي)",
+      "enabled": true
+    },
+    {
+      "id": "pay-card",
+      "name": "بطاقة بنكية",
+      "note": "دفع بطاقة تجريبي — لا تُخصم أي مبالغ ولا تُخزَّن بيانات البطاقة.",
+      "enabled": true
+    }
+  ],
+  "settings": {
+    "announcement": "توصيل فوري خلال دقائق — دعم 24 ساعة",
+    "announcementEnabled": true,
+    "supportEmail": "",
+    "supportWhatsapp": ""
+  }
+}
