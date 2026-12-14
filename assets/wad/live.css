@@ -1,0 +1,49 @@
+/* ==========================================================================
+   ود الخليفة — أنماط النسخة المنشورة على الويب (بدون واجهة الإدارة)
+   ========================================================================== */
+
+.wad-announce {
+  position: relative;
+  z-index: 5;
+  padding: 8px 14px;
+  text-align: center;
+  font-size: 0.78rem;
+  line-height: 1.6;
+  color: #f4d99a;
+  background: linear-gradient(90deg, #0f3b2d, #123c30);
+  border-bottom: 1px solid rgba(233, 196, 106, 0.25);
+}
+
+.wad-pkg-disabled {
+  opacity: 0.45;
+  text-decoration: line-through;
+  cursor: not-allowed;
+}
+
+.wad-soldout {
+  display: block;
+  font-size: 0.62rem;
+  color: #ffb4b4;
+  text-decoration: none;
+}
+
+.wad-select {
+  width: 100%;
+  padding: 12px 14px;
+  border-radius: var(--radius-sm, 12px);
+  border: 1px solid var(--line, rgba(244, 239, 227, 0.09));
+  background: rgba(4, 12, 9, 0.6);
+  color: var(--text, #f4efe3);
+  font-family: inherit;
+  font-size: 0.9rem;
+}
+
+.wad-select:focus {
+  outline: none;
+  border-color: var(--brand, #35c495);
+  box-shadow: 0 0 0 3px rgba(53, 196, 149, 0.14);
+}
+
+.wad-pay-field .field-hint {
+  display: block;
+}
